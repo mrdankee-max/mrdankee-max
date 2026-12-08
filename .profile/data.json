@@ -1,21 +1,17 @@
 {
- "key": "3208f2ed",
- "stars": 4,
- "contributions": 182,
- "repos": 16,
+ "key": "2ec233d4",
+ "stars": 3,
+ "contributions": 163,
+ "repos": 14,
  "followers": 0,
  "languages": [
   [
    "JavaScript",
-   24925
+   17906
   ],
   [
    "TypeScript",
    9193
-  ],
-  [
-   "Python",
-   1459
   ]
  ],
  "days": [
@@ -73,12 +69,12 @@
     "today": false
    },
    {
-    "c": 8,
+    "c": 7,
     "day": 2,
     "today": false
    },
    {
-    "c": 12,
+    "c": 0,
     "day": 3,
     "today": false
    },
@@ -100,11 +96,15 @@
     "today": false
    },
    {
-    "c": 0,
+    "c": 4,
     "day": 7,
+    "today": false
+   },
+   {
+    "c": 2,
+    "day": 8,
     "today": true
    },
-   null,
    null,
    null,
    null,
@@ -112,7 +112,7 @@
   ]
  ],
  "streak": {
-  "current": 2,
+  "current": 4,
   "longest": 5
  },
  "pins": [],
@@ -145,21 +145,21 @@
    "topics": []
   },
   {
-   "name": "Rich",
-   "url": "https://github.com/mrdankee-max/Rich",
+   "name": "dont-video",
+   "url": "https://github.com/mrdankee-max/dont-video",
    "text": "",
    "fork": false,
-   "stars": 1,
+   "stars": 0,
    "language": null,
    "topics": []
   },
   {
-   "name": "VizloreGram",
-   "url": "https://github.com/mrdankee-max/VizloreGram",
+   "name": "Dongram",
+   "url": "https://github.com/mrdankee-max/Dongram",
    "text": "",
    "fork": false,
    "stars": 0,
-   "language": "Python",
+   "language": null,
    "topics": []
   },
   {
@@ -190,30 +190,12 @@
    "topics": []
   },
   {
-   "name": "Dark-Revoke",
-   "url": "https://github.com/mrdankee-max/Dark-Revoke",
-   "text": "",
-   "fork": false,
-   "stars": 0,
-   "language": null,
-   "topics": []
-  },
-  {
    "name": "Revoke-iOS",
    "url": "https://github.com/mrdankee-max/Revoke-iOS",
    "text": "",
    "fork": false,
    "stars": 0,
    "language": null,
-   "topics": []
-  },
-  {
-   "name": "revoke-telegram-bot",
-   "url": "https://github.com/mrdankee-max/revoke-telegram-bot",
-   "text": "",
-   "fork": false,
-   "stars": 0,
-   "language": "JavaScript",
    "topics": []
   },
   {
