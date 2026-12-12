@@ -1,5 +1,5 @@
 {
- "key": "ddef37df",
+ "key": "5953697e",
  "stars": 3,
  "contributions": 167,
  "repos": 15,
@@ -118,9 +118,13 @@
    {
     "c": 4,
     "day": 11,
-    "today": true
+    "today": false
    },
-   null
+   {
+    "c": 0,
+    "day": 12,
+    "today": true
+   }
   ]
  ],
  "streak": {
